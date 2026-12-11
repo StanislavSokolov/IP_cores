@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7z020clg484-3" LaunchTime="1796976007">
+<GenRun Id="synth_1" LaunchPart="xc7z020clg484-3" LaunchTime="1796986025">
   <File Type="PA-TCL" Name="RotationSpeedSensor_wrapper.tcl"/>
   <File Type="RDS-PROPCONSTRS" Name="RotationSpeedSensor_wrapper_drc_synth.rpt"/>
   <File Type="REPORTS-TCL" Name="RotationSpeedSensor_wrapper_reports.tcl"/>

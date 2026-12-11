@@ -1,7 +1,7 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0x1F4C98A1333F4CF2",
+      "boundary_crc": "0xB6D0FA6B491CE658",
       "device": "xc7z020clg484-3",
       "name": "RotationSpeedSensor",
       "synth_flow_mode": "Hierarchical",
@@ -35,22 +35,22 @@
       "xlslice_9": ""
     },
     "ports": {
-      "pulsecounter_0": {
+      "pulsecounter_s2_90": {
         "direction": "O",
         "left": "15",
         "right": "0"
       },
-      "pulsecounter_1": {
+      "pulsecounter_s2_0": {
         "direction": "O",
         "left": "15",
         "right": "0"
       },
-      "pulsecounter_2": {
+      "pulsecounter_s1_90": {
         "direction": "O",
         "left": "15",
         "right": "0"
       },
-      "pulsecounter_3": {
+      "pulsecounter_s1_0": {
         "direction": "O",
         "left": "15",
         "right": "0"
@@ -88,35 +88,35 @@
           }
         }
       },
-      "freqrateselectorin": {
+      "freqrateselector": {
         "direction": "I"
       },
-      "time_zero_0": {
+      "time_s2_zero": {
         "direction": "O",
         "left": "15",
         "right": "0"
       },
-      "pulsecounter_rising_zero_0": {
+      "pulsecounter_rising_s2_zero": {
         "direction": "O",
         "left": "15",
         "right": "0"
       },
-      "pulsecounter_falling_zero_0": {
+      "pulsecounter_falling_s2_zero": {
         "direction": "O",
         "left": "15",
         "right": "0"
       },
-      "time_zero_1": {
+      "time_s1_zero": {
         "direction": "O",
         "left": "15",
         "right": "0"
       },
-      "pulsecounter_rising_zero_1": {
+      "pulsecounter_rising_s1_zero": {
         "direction": "O",
         "left": "15",
         "right": "0"
       },
-      "pulsecounter_falling_zero_1": {
+      "pulsecounter_falling_s1_zero": {
         "direction": "O",
         "left": "15",
         "right": "0"
@@ -141,17 +141,17 @@
         "left": "15",
         "right": "0"
       },
-      "regout_1": {
+      "readiness": {
         "direction": "O",
         "left": "15",
         "right": "0"
       },
-      "speedsensorout": {
+      "speedsen": {
         "direction": "O",
         "left": "1",
         "right": "0"
       },
-      "direction_0": {
+      "directions": {
         "direction": "O",
         "left": "3",
         "right": "0"
@@ -409,25 +409,25 @@
       "PulseDurationCounter_0_pulsecounter": {
         "ports": [
           "PulseDurationCounter_0/pulsecounter",
-          "pulsecounter_0"
+          "pulsecounter_s2_90"
         ]
       },
       "PulseDurationCounter_1_pulsecounter": {
         "ports": [
           "PulseDurationCounter_1/pulsecounter",
-          "pulsecounter_1"
+          "pulsecounter_s2_0"
         ]
       },
       "PulseDurationCounter_2_pulsecounter": {
         "ports": [
           "PulseDurationCounter_2/pulsecounter",
-          "pulsecounter_2"
+          "pulsecounter_s1_90"
         ]
       },
       "PulseDurationCounter_3_pulsecounter": {
         "ports": [
           "PulseDurationCounter_3/pulsecounter",
-          "pulsecounter_3"
+          "pulsecounter_s1_0"
         ]
       },
       "clk_0_1": {
@@ -522,7 +522,7 @@
       },
       "freqrateselectorin_0_1": {
         "ports": [
-          "freqrateselectorin",
+          "freqrateselector",
           "PulseDurationCounter_0/freqrateselectorin",
           "PulseDurationCounter_1/freqrateselectorin",
           "PulseDurationCounter_3/freqrateselectorin",
@@ -556,37 +556,37 @@
       "CounterZeroPoint_ver_0_time_zero": {
         "ports": [
           "CounterZeroPoint_ver_0/time_zero",
-          "time_zero_0"
+          "time_s2_zero"
         ]
       },
       "CounterZeroPoint_ver_0_pulsecounter_rising_zero": {
         "ports": [
           "CounterZeroPoint_ver_0/pulsecounter_rising_zero",
-          "pulsecounter_rising_zero_0"
+          "pulsecounter_rising_s2_zero"
         ]
       },
       "CounterZeroPoint_ver_0_pulsecounter_falling_zero": {
         "ports": [
           "CounterZeroPoint_ver_0/pulsecounter_falling_zero",
-          "pulsecounter_falling_zero_0"
+          "pulsecounter_falling_s2_zero"
         ]
       },
       "CounterZeroPoint_ver_1_time_zero": {
         "ports": [
           "CounterZeroPoint_ver_1/time_zero",
-          "time_zero_1"
+          "time_s1_zero"
         ]
       },
       "CounterZeroPoint_ver_1_pulsecounter_rising_zero": {
         "ports": [
           "CounterZeroPoint_ver_1/pulsecounter_rising_zero",
-          "pulsecounter_rising_zero_1"
+          "pulsecounter_rising_s1_zero"
         ]
       },
       "CounterZeroPoint_ver_1_pulsecounter_falling_zero": {
         "ports": [
           "CounterZeroPoint_ver_1/pulsecounter_falling_zero",
-          "pulsecounter_falling_zero_1"
+          "pulsecounter_falling_s1_zero"
         ]
       },
       "CheckToAlive_ver_1_0_0_regout": {
@@ -635,13 +635,13 @@
       "ReadinessSearch_0_regout": {
         "ports": [
           "ReadinessSearch_0/regout",
-          "regout_1"
+          "readiness"
         ]
       },
       "ChannelsSelectorAndD_0_regout": {
         "ports": [
           "ChannelsSelectorAndD_0/regout",
-          "speedsensorout",
+          "speedsen",
           "xlslice_4/Din",
           "xlslice_5/Din"
         ]
@@ -661,7 +661,7 @@
       "ChannelsSelectorAndD_0_direction": {
         "ports": [
           "ChannelsSelectorAndD_0/direction",
-          "direction_0",
+          "directions",
           "xlslice_6/Din",
           "xlslice_7/Din"
         ]

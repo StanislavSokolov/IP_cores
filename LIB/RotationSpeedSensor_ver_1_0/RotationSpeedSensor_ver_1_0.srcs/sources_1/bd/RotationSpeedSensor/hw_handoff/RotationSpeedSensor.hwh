@@ -1,25 +1,25 @@
 ﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
-<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Fri Dec 11 11:00:00 2026" VIVADOVERSION="2019.1">
+<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Fri Dec 11 13:47:04 2026" VIVADOVERSION="2019.1">
 
   <SYSTEMINFO ARCH="zynq" DEVICE="7z020" NAME="RotationSpeedSensor" PACKAGE="clg484" SPEEDGRADE="-3"/>
 
   <EXTERNALPORTS>
-    <PORT DIR="O" LEFT="15" NAME="pulsecounter_0" RIGHT="0" SIGIS="undef" SIGNAME="PulseDurationCounter_0_pulsecounter">
+    <PORT DIR="O" LEFT="15" NAME="pulsecounter_s2_90" RIGHT="0" SIGIS="undef" SIGNAME="PulseDurationCounter_0_pulsecounter">
       <CONNECTIONS>
         <CONNECTION INSTANCE="PulseDurationCounter_0" PORT="pulsecounter"/>
       </CONNECTIONS>
     </PORT>
-    <PORT DIR="O" LEFT="15" NAME="pulsecounter_1" RIGHT="0" SIGIS="undef" SIGNAME="PulseDurationCounter_1_pulsecounter">
+    <PORT DIR="O" LEFT="15" NAME="pulsecounter_s2_0" RIGHT="0" SIGIS="undef" SIGNAME="PulseDurationCounter_1_pulsecounter">
       <CONNECTIONS>
         <CONNECTION INSTANCE="PulseDurationCounter_1" PORT="pulsecounter"/>
       </CONNECTIONS>
     </PORT>
-    <PORT DIR="O" LEFT="15" NAME="pulsecounter_2" RIGHT="0" SIGIS="undef" SIGNAME="PulseDurationCounter_2_pulsecounter">
+    <PORT DIR="O" LEFT="15" NAME="pulsecounter_s1_90" RIGHT="0" SIGIS="undef" SIGNAME="PulseDurationCounter_2_pulsecounter">
       <CONNECTIONS>
         <CONNECTION INSTANCE="PulseDurationCounter_2" PORT="pulsecounter"/>
       </CONNECTIONS>
     </PORT>
-    <PORT DIR="O" LEFT="15" NAME="pulsecounter_3" RIGHT="0" SIGIS="undef" SIGNAME="PulseDurationCounter_3_pulsecounter">
+    <PORT DIR="O" LEFT="15" NAME="pulsecounter_s1_0" RIGHT="0" SIGIS="undef" SIGNAME="PulseDurationCounter_3_pulsecounter">
       <CONNECTIONS>
         <CONNECTION INSTANCE="PulseDurationCounter_3" PORT="pulsecounter"/>
       </CONNECTIONS>
@@ -46,7 +46,7 @@
         <CONNECTION INSTANCE="xlconcat_0" PORT="dout"/>
       </CONNECTIONS>
     </PORT>
-    <PORT DIR="I" NAME="freqrateselectorin" SIGIS="undef" SIGNAME="External_Ports_freqrateselectorin">
+    <PORT DIR="I" NAME="freqrateselector" SIGIS="undef" SIGNAME="External_Ports_freqrateselector">
       <CONNECTIONS>
         <CONNECTION INSTANCE="PulseDurationCounter_0" PORT="freqrateselectorin"/>
         <CONNECTION INSTANCE="PulseDurationCounter_1" PORT="freqrateselectorin"/>
@@ -54,32 +54,32 @@
         <CONNECTION INSTANCE="PulseDurationCounter_2" PORT="freqrateselectorin"/>
       </CONNECTIONS>
     </PORT>
-    <PORT DIR="O" LEFT="15" NAME="time_zero_0" RIGHT="0" SIGIS="undef" SIGNAME="CounterZeroPoint_ver_0_time_zero">
+    <PORT DIR="O" LEFT="15" NAME="time_s2_zero" RIGHT="0" SIGIS="undef" SIGNAME="CounterZeroPoint_ver_0_time_zero">
       <CONNECTIONS>
         <CONNECTION INSTANCE="CounterZeroPoint_ver_0" PORT="time_zero"/>
       </CONNECTIONS>
     </PORT>
-    <PORT DIR="O" LEFT="15" NAME="pulsecounter_rising_zero_0" RIGHT="0" SIGIS="undef" SIGNAME="CounterZeroPoint_ver_0_pulsecounter_rising_zero">
+    <PORT DIR="O" LEFT="15" NAME="pulsecounter_rising_s2_zero" RIGHT="0" SIGIS="undef" SIGNAME="CounterZeroPoint_ver_0_pulsecounter_rising_zero">
       <CONNECTIONS>
         <CONNECTION INSTANCE="CounterZeroPoint_ver_0" PORT="pulsecounter_rising_zero"/>
       </CONNECTIONS>
     </PORT>
-    <PORT DIR="O" LEFT="15" NAME="pulsecounter_falling_zero_0" RIGHT="0" SIGIS="undef" SIGNAME="CounterZeroPoint_ver_0_pulsecounter_falling_zero">
+    <PORT DIR="O" LEFT="15" NAME="pulsecounter_falling_s2_zero" RIGHT="0" SIGIS="undef" SIGNAME="CounterZeroPoint_ver_0_pulsecounter_falling_zero">
       <CONNECTIONS>
         <CONNECTION INSTANCE="CounterZeroPoint_ver_0" PORT="pulsecounter_falling_zero"/>
       </CONNECTIONS>
     </PORT>
-    <PORT DIR="O" LEFT="15" NAME="time_zero_1" RIGHT="0" SIGIS="undef" SIGNAME="CounterZeroPoint_ver_1_time_zero">
+    <PORT DIR="O" LEFT="15" NAME="time_s1_zero" RIGHT="0" SIGIS="undef" SIGNAME="CounterZeroPoint_ver_1_time_zero">
       <CONNECTIONS>
         <CONNECTION INSTANCE="CounterZeroPoint_ver_1" PORT="time_zero"/>
       </CONNECTIONS>
     </PORT>
-    <PORT DIR="O" LEFT="15" NAME="pulsecounter_rising_zero_1" RIGHT="0" SIGIS="undef" SIGNAME="CounterZeroPoint_ver_1_pulsecounter_rising_zero">
+    <PORT DIR="O" LEFT="15" NAME="pulsecounter_rising_s1_zero" RIGHT="0" SIGIS="undef" SIGNAME="CounterZeroPoint_ver_1_pulsecounter_rising_zero">
       <CONNECTIONS>
         <CONNECTION INSTANCE="CounterZeroPoint_ver_1" PORT="pulsecounter_rising_zero"/>
       </CONNECTIONS>
     </PORT>
-    <PORT DIR="O" LEFT="15" NAME="pulsecounter_falling_zero_1" RIGHT="0" SIGIS="undef" SIGNAME="CounterZeroPoint_ver_1_pulsecounter_falling_zero">
+    <PORT DIR="O" LEFT="15" NAME="pulsecounter_falling_s1_zero" RIGHT="0" SIGIS="undef" SIGNAME="CounterZeroPoint_ver_1_pulsecounter_falling_zero">
       <CONNECTIONS>
         <CONNECTION INSTANCE="CounterZeroPoint_ver_1" PORT="pulsecounter_falling_zero"/>
       </CONNECTIONS>
@@ -110,17 +110,17 @@
         <CONNECTION INSTANCE="ReadinessSearch_0" PORT="regin"/>
       </CONNECTIONS>
     </PORT>
-    <PORT DIR="O" LEFT="15" NAME="regout_1" RIGHT="0" SIGIS="undef" SIGNAME="ReadinessSearch_0_regout">
+    <PORT DIR="O" LEFT="15" NAME="readiness" RIGHT="0" SIGIS="undef" SIGNAME="ReadinessSearch_0_regout">
       <CONNECTIONS>
         <CONNECTION INSTANCE="ReadinessSearch_0" PORT="regout"/>
       </CONNECTIONS>
     </PORT>
-    <PORT DIR="O" LEFT="1" NAME="speedsensorout" RIGHT="0" SIGIS="undef" SIGNAME="ChannelsSelectorAndD_0_regout">
+    <PORT DIR="O" LEFT="1" NAME="speedsen" RIGHT="0" SIGIS="undef" SIGNAME="ChannelsSelectorAndD_0_regout">
       <CONNECTIONS>
         <CONNECTION INSTANCE="ChannelsSelectorAndD_0" PORT="regout"/>
       </CONNECTIONS>
     </PORT>
-    <PORT DIR="O" LEFT="3" NAME="direction_0" RIGHT="0" SIGIS="undef" SIGNAME="ChannelsSelectorAndD_0_direction">
+    <PORT DIR="O" LEFT="3" NAME="directions" RIGHT="0" SIGIS="undef" SIGNAME="ChannelsSelectorAndD_0_direction">
       <CONNECTIONS>
         <CONNECTION INSTANCE="ChannelsSelectorAndD_0" PORT="direction"/>
       </CONNECTIONS>
@@ -171,14 +171,14 @@
         </PORT>
         <PORT DIR="O" LEFT="1" NAME="regout" RIGHT="0" SIGIS="undef" SIGNAME="ChannelsSelectorAndD_0_regout">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="speedsensorout"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="speedsen"/>
             <CONNECTION INSTANCE="xlslice_4" PORT="Din"/>
             <CONNECTION INSTANCE="xlslice_5" PORT="Din"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" LEFT="3" NAME="direction" RIGHT="0" SIGIS="undef" SIGNAME="ChannelsSelectorAndD_0_direction">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="direction_0"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="directions"/>
             <CONNECTION INSTANCE="xlslice_6" PORT="Din"/>
             <CONNECTION INSTANCE="xlslice_7" PORT="Din"/>
           </CONNECTIONS>
@@ -253,17 +253,17 @@
         </PORT>
         <PORT DIR="O" LEFT="15" NAME="time_zero" RIGHT="0" SIGIS="undef" SIGNAME="CounterZeroPoint_ver_0_time_zero">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="time_zero_0"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="time_s2_zero"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" LEFT="15" NAME="pulsecounter_rising_zero" RIGHT="0" SIGIS="undef" SIGNAME="CounterZeroPoint_ver_0_pulsecounter_rising_zero">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="pulsecounter_rising_zero_0"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="pulsecounter_rising_s2_zero"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" LEFT="15" NAME="pulsecounter_falling_zero" RIGHT="0" SIGIS="undef" SIGNAME="CounterZeroPoint_ver_0_pulsecounter_falling_zero">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="pulsecounter_falling_zero_0"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="pulsecounter_falling_s2_zero"/>
           </CONNECTIONS>
         </PORT>
       </PORTS>
@@ -303,17 +303,17 @@
         </PORT>
         <PORT DIR="O" LEFT="15" NAME="time_zero" RIGHT="0" SIGIS="undef" SIGNAME="CounterZeroPoint_ver_1_time_zero">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="time_zero_1"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="time_s1_zero"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" LEFT="15" NAME="pulsecounter_rising_zero" RIGHT="0" SIGIS="undef" SIGNAME="CounterZeroPoint_ver_1_pulsecounter_rising_zero">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="pulsecounter_rising_zero_1"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="pulsecounter_rising_s1_zero"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" LEFT="15" NAME="pulsecounter_falling_zero" RIGHT="0" SIGIS="undef" SIGNAME="CounterZeroPoint_ver_1_pulsecounter_falling_zero">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="pulsecounter_falling_zero_1"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="pulsecounter_falling_s1_zero"/>
           </CONNECTIONS>
         </PORT>
       </PORTS>
@@ -441,9 +441,9 @@
             <CONNECTION INSTANCE="FrequencyDivider_ver_0" PORT="clkdiv"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" NAME="freqrateselectorin" SIGIS="undef" SIGNAME="External_Ports_freqrateselectorin">
+        <PORT DIR="I" NAME="freqrateselectorin" SIGIS="undef" SIGNAME="External_Ports_freqrateselector">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="freqrateselectorin"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="freqrateselector"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="I" NAME="speedsensor" SIGIS="undef" SIGNAME="xlslice_0_Dout">
@@ -463,7 +463,7 @@
         </PORT>
         <PORT DIR="O" LEFT="15" NAME="pulsecounter" RIGHT="0" SIGIS="undef" SIGNAME="PulseDurationCounter_0_pulsecounter">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="pulsecounter_0"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="pulsecounter_s2_90"/>
           </CONNECTIONS>
         </PORT>
       </PORTS>
@@ -486,9 +486,9 @@
             <CONNECTION INSTANCE="FrequencyDivider_ver_0" PORT="clkdiv"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" NAME="freqrateselectorin" SIGIS="undef" SIGNAME="External_Ports_freqrateselectorin">
+        <PORT DIR="I" NAME="freqrateselectorin" SIGIS="undef" SIGNAME="External_Ports_freqrateselector">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="freqrateselectorin"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="freqrateselector"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="I" NAME="speedsensor" SIGIS="undef" SIGNAME="xlslice_1_Dout">
@@ -508,7 +508,7 @@
         </PORT>
         <PORT DIR="O" LEFT="15" NAME="pulsecounter" RIGHT="0" SIGIS="undef" SIGNAME="PulseDurationCounter_1_pulsecounter">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="pulsecounter_1"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="pulsecounter_s2_0"/>
           </CONNECTIONS>
         </PORT>
       </PORTS>
@@ -531,9 +531,9 @@
             <CONNECTION INSTANCE="FrequencyDivider_ver_0" PORT="clkdiv"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" NAME="freqrateselectorin" SIGIS="undef" SIGNAME="External_Ports_freqrateselectorin">
+        <PORT DIR="I" NAME="freqrateselectorin" SIGIS="undef" SIGNAME="External_Ports_freqrateselector">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="freqrateselectorin"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="freqrateselector"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="I" NAME="speedsensor" SIGIS="undef" SIGNAME="xlslice_2_Dout">
@@ -553,7 +553,7 @@
         </PORT>
         <PORT DIR="O" LEFT="15" NAME="pulsecounter" RIGHT="0" SIGIS="undef" SIGNAME="PulseDurationCounter_2_pulsecounter">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="pulsecounter_2"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="pulsecounter_s1_90"/>
           </CONNECTIONS>
         </PORT>
       </PORTS>
@@ -576,9 +576,9 @@
             <CONNECTION INSTANCE="FrequencyDivider_ver_0" PORT="clkdiv"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" NAME="freqrateselectorin" SIGIS="undef" SIGNAME="External_Ports_freqrateselectorin">
+        <PORT DIR="I" NAME="freqrateselectorin" SIGIS="undef" SIGNAME="External_Ports_freqrateselector">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="freqrateselectorin"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="freqrateselector"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="I" NAME="speedsensor" SIGIS="undef" SIGNAME="xlslice_3_Dout">
@@ -598,7 +598,7 @@
         </PORT>
         <PORT DIR="O" LEFT="15" NAME="pulsecounter" RIGHT="0" SIGIS="undef" SIGNAME="PulseDurationCounter_3_pulsecounter">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="pulsecounter_3"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="pulsecounter_s1_0"/>
           </CONNECTIONS>
         </PORT>
       </PORTS>
@@ -627,7 +627,7 @@
         </PORT>
         <PORT DIR="O" LEFT="15" NAME="regout" RIGHT="0" SIGIS="undef" SIGNAME="ReadinessSearch_0_regout">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="regout_1"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="readiness"/>
           </CONNECTIONS>
         </PORT>
       </PORTS>

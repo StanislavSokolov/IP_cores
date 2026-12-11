@@ -1,7 +1,7 @@
 //Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2019.1 (win64) Build 2552052 Fri May 24 14:49:42 MDT 2019
-//Date        : Fri Dec 11 10:59:59 2026
+//Date        : Fri Dec 11 13:47:03 2026
 //Host        : STAS-W10 running 64-bit major release  (build 9200)
 //Command     : generate_target RotationSpeedSensor_wrapper.bd
 //Design      : RotationSpeedSensor_wrapper
@@ -11,90 +11,90 @@
 
 module RotationSpeedSensor_wrapper
    (clk,
-    direction_0,
+    directions,
     enablechannels,
-    freqrateselectorin,
+    freqrateselector,
     inputs,
     isAlive,
     isValid,
-    pulsecounter_0,
-    pulsecounter_1,
-    pulsecounter_2,
-    pulsecounter_3,
-    pulsecounter_falling_zero_0,
-    pulsecounter_falling_zero_1,
-    pulsecounter_rising_zero_0,
-    pulsecounter_rising_zero_1,
-    regout_1,
+    pulsecounter_falling_s1_zero,
+    pulsecounter_falling_s2_zero,
+    pulsecounter_rising_s1_zero,
+    pulsecounter_rising_s2_zero,
+    pulsecounter_s1_0,
+    pulsecounter_s1_90,
+    pulsecounter_s2_0,
+    pulsecounter_s2_90,
+    readiness,
+    speedsen,
     speedsensor,
-    speedsensorout,
-    time_zero_0,
-    time_zero_1,
+    time_s1_zero,
+    time_s2_zero,
     zeropoints);
   input clk;
-  output [3:0]direction_0;
+  output [3:0]directions;
   input [7:0]enablechannels;
-  input freqrateselectorin;
+  input freqrateselector;
   input [15:0]inputs;
   output [7:0]isAlive;
   output [7:0]isValid;
-  output [15:0]pulsecounter_0;
-  output [15:0]pulsecounter_1;
-  output [15:0]pulsecounter_2;
-  output [15:0]pulsecounter_3;
-  output [15:0]pulsecounter_falling_zero_0;
-  output [15:0]pulsecounter_falling_zero_1;
-  output [15:0]pulsecounter_rising_zero_0;
-  output [15:0]pulsecounter_rising_zero_1;
-  output [15:0]regout_1;
+  output [15:0]pulsecounter_falling_s1_zero;
+  output [15:0]pulsecounter_falling_s2_zero;
+  output [15:0]pulsecounter_rising_s1_zero;
+  output [15:0]pulsecounter_rising_s2_zero;
+  output [15:0]pulsecounter_s1_0;
+  output [15:0]pulsecounter_s1_90;
+  output [15:0]pulsecounter_s2_0;
+  output [15:0]pulsecounter_s2_90;
+  output [15:0]readiness;
+  output [1:0]speedsen;
   input [7:0]speedsensor;
-  output [1:0]speedsensorout;
-  output [15:0]time_zero_0;
-  output [15:0]time_zero_1;
+  output [15:0]time_s1_zero;
+  output [15:0]time_s2_zero;
   input [1:0]zeropoints;
 
   wire clk;
-  wire [3:0]direction_0;
+  wire [3:0]directions;
   wire [7:0]enablechannels;
-  wire freqrateselectorin;
+  wire freqrateselector;
   wire [15:0]inputs;
   wire [7:0]isAlive;
   wire [7:0]isValid;
-  wire [15:0]pulsecounter_0;
-  wire [15:0]pulsecounter_1;
-  wire [15:0]pulsecounter_2;
-  wire [15:0]pulsecounter_3;
-  wire [15:0]pulsecounter_falling_zero_0;
-  wire [15:0]pulsecounter_falling_zero_1;
-  wire [15:0]pulsecounter_rising_zero_0;
-  wire [15:0]pulsecounter_rising_zero_1;
-  wire [15:0]regout_1;
+  wire [15:0]pulsecounter_falling_s1_zero;
+  wire [15:0]pulsecounter_falling_s2_zero;
+  wire [15:0]pulsecounter_rising_s1_zero;
+  wire [15:0]pulsecounter_rising_s2_zero;
+  wire [15:0]pulsecounter_s1_0;
+  wire [15:0]pulsecounter_s1_90;
+  wire [15:0]pulsecounter_s2_0;
+  wire [15:0]pulsecounter_s2_90;
+  wire [15:0]readiness;
+  wire [1:0]speedsen;
   wire [7:0]speedsensor;
-  wire [1:0]speedsensorout;
-  wire [15:0]time_zero_0;
-  wire [15:0]time_zero_1;
+  wire [15:0]time_s1_zero;
+  wire [15:0]time_s2_zero;
   wire [1:0]zeropoints;
 
   RotationSpeedSensor RotationSpeedSensor_i
        (.clk(clk),
-        .direction_0(direction_0),
+        .directions(directions),
         .enablechannels(enablechannels),
-        .freqrateselectorin(freqrateselectorin),
+        .freqrateselector(freqrateselector),
         .inputs(inputs),
         .isAlive(isAlive),
         .isValid(isValid),
-        .pulsecounter_0(pulsecounter_0),
-        .pulsecounter_1(pulsecounter_1),
-        .pulsecounter_2(pulsecounter_2),
-        .pulsecounter_3(pulsecounter_3),
-        .pulsecounter_falling_zero_0(pulsecounter_falling_zero_0),
-        .pulsecounter_falling_zero_1(pulsecounter_falling_zero_1),
-        .pulsecounter_rising_zero_0(pulsecounter_rising_zero_0),
-        .pulsecounter_rising_zero_1(pulsecounter_rising_zero_1),
-        .regout_1(regout_1),
+        .pulsecounter_falling_s1_zero(pulsecounter_falling_s1_zero),
+        .pulsecounter_falling_s2_zero(pulsecounter_falling_s2_zero),
+        .pulsecounter_rising_s1_zero(pulsecounter_rising_s1_zero),
+        .pulsecounter_rising_s2_zero(pulsecounter_rising_s2_zero),
+        .pulsecounter_s1_0(pulsecounter_s1_0),
+        .pulsecounter_s1_90(pulsecounter_s1_90),
+        .pulsecounter_s2_0(pulsecounter_s2_0),
+        .pulsecounter_s2_90(pulsecounter_s2_90),
+        .readiness(readiness),
+        .speedsen(speedsen),
         .speedsensor(speedsensor),
-        .speedsensorout(speedsensorout),
-        .time_zero_0(time_zero_0),
-        .time_zero_1(time_zero_1),
+        .time_s1_zero(time_s1_zero),
+        .time_s2_zero(time_s2_zero),
         .zeropoints(zeropoints));
 endmodule

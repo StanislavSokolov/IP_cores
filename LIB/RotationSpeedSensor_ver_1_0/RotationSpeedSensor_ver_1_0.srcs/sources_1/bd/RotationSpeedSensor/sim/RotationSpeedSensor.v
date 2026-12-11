@@ -1,7 +1,7 @@
 //Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2019.1 (win64) Build 2552052 Fri May 24 14:49:42 MDT 2019
-//Date        : Fri Dec 11 10:59:59 2026
+//Date        : Fri Dec 11 13:47:03 2026
 //Host        : STAS-W10 running 64-bit major release  (build 9200)
 //Command     : generate_target RotationSpeedSensor.bd
 //Design      : RotationSpeedSensor
@@ -12,46 +12,46 @@
 (* CORE_GENERATION_INFO = "RotationSpeedSensor,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=RotationSpeedSensor,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=24,numReposBlks=24,numNonXlnxBlks=13,numHierBlks=0,maxHierDepth=0,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=0,numPkgbdBlks=0,bdsource=USER,synth_mode=OOC_per_IP}" *) (* HW_HANDOFF = "RotationSpeedSensor.hwdef" *) 
 module RotationSpeedSensor
    (clk,
-    direction_0,
+    directions,
     enablechannels,
-    freqrateselectorin,
+    freqrateselector,
     inputs,
     isAlive,
     isValid,
-    pulsecounter_0,
-    pulsecounter_1,
-    pulsecounter_2,
-    pulsecounter_3,
-    pulsecounter_falling_zero_0,
-    pulsecounter_falling_zero_1,
-    pulsecounter_rising_zero_0,
-    pulsecounter_rising_zero_1,
-    regout_1,
+    pulsecounter_falling_s1_zero,
+    pulsecounter_falling_s2_zero,
+    pulsecounter_rising_s1_zero,
+    pulsecounter_rising_s2_zero,
+    pulsecounter_s1_0,
+    pulsecounter_s1_90,
+    pulsecounter_s2_0,
+    pulsecounter_s2_90,
+    readiness,
+    speedsen,
     speedsensor,
-    speedsensorout,
-    time_zero_0,
-    time_zero_1,
+    time_s1_zero,
+    time_s2_zero,
     zeropoints);
   (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 CLK.CLK CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.CLK, CLK_DOMAIN RotationSpeedSensor_clk_0, FREQ_HZ 100000000, INSERT_VIP 0, PHASE 0.000" *) input clk;
-  output [3:0]direction_0;
+  output [3:0]directions;
   input [7:0]enablechannels;
-  input freqrateselectorin;
+  input freqrateselector;
   input [15:0]inputs;
   output [7:0]isAlive;
   output [7:0]isValid;
-  output [15:0]pulsecounter_0;
-  output [15:0]pulsecounter_1;
-  output [15:0]pulsecounter_2;
-  output [15:0]pulsecounter_3;
-  output [15:0]pulsecounter_falling_zero_0;
-  output [15:0]pulsecounter_falling_zero_1;
-  output [15:0]pulsecounter_rising_zero_0;
-  output [15:0]pulsecounter_rising_zero_1;
-  output [15:0]regout_1;
+  output [15:0]pulsecounter_falling_s1_zero;
+  output [15:0]pulsecounter_falling_s2_zero;
+  output [15:0]pulsecounter_rising_s1_zero;
+  output [15:0]pulsecounter_rising_s2_zero;
+  output [15:0]pulsecounter_s1_0;
+  output [15:0]pulsecounter_s1_90;
+  output [15:0]pulsecounter_s2_0;
+  output [15:0]pulsecounter_s2_90;
+  output [15:0]readiness;
+  output [1:0]speedsen;
   input [7:0]speedsensor;
-  output [1:0]speedsensorout;
-  output [15:0]time_zero_0;
-  output [15:0]time_zero_1;
+  output [15:0]time_s1_zero;
+  output [15:0]time_s2_zero;
   input [1:0]zeropoints;
 
   wire [3:0]ChannelsSelectorAndD_0_direction;
@@ -101,24 +101,24 @@ module RotationSpeedSensor
   assign Din_0_1 = speedsensor[7:0];
   assign Din_0_2 = zeropoints[1:0];
   assign clk_0_1 = clk;
-  assign direction_0[3:0] = ChannelsSelectorAndD_0_direction;
-  assign freqrateselectorin_0_1 = freqrateselectorin;
+  assign directions[3:0] = ChannelsSelectorAndD_0_direction;
+  assign freqrateselectorin_0_1 = freqrateselector;
   assign isAlive[7:0] = CheckToAlive_ver_1_0_0_regout;
   assign isValid[7:0] = xlconcat_0_dout;
-  assign pulsecounter_0[15:0] = PulseDurationCounter_0_pulsecounter;
-  assign pulsecounter_1[15:0] = PulseDurationCounter_1_pulsecounter;
-  assign pulsecounter_2[15:0] = PulseDurationCounter_2_pulsecounter;
-  assign pulsecounter_3[15:0] = PulseDurationCounter_3_pulsecounter;
-  assign pulsecounter_falling_zero_0[15:0] = CounterZeroPoint_ver_0_pulsecounter_falling_zero;
-  assign pulsecounter_falling_zero_1[15:0] = CounterZeroPoint_ver_1_pulsecounter_falling_zero;
-  assign pulsecounter_rising_zero_0[15:0] = CounterZeroPoint_ver_0_pulsecounter_rising_zero;
-  assign pulsecounter_rising_zero_1[15:0] = CounterZeroPoint_ver_1_pulsecounter_rising_zero;
+  assign pulsecounter_falling_s1_zero[15:0] = CounterZeroPoint_ver_1_pulsecounter_falling_zero;
+  assign pulsecounter_falling_s2_zero[15:0] = CounterZeroPoint_ver_0_pulsecounter_falling_zero;
+  assign pulsecounter_rising_s1_zero[15:0] = CounterZeroPoint_ver_1_pulsecounter_rising_zero;
+  assign pulsecounter_rising_s2_zero[15:0] = CounterZeroPoint_ver_0_pulsecounter_rising_zero;
+  assign pulsecounter_s1_0[15:0] = PulseDurationCounter_3_pulsecounter;
+  assign pulsecounter_s1_90[15:0] = PulseDurationCounter_2_pulsecounter;
+  assign pulsecounter_s2_0[15:0] = PulseDurationCounter_1_pulsecounter;
+  assign pulsecounter_s2_90[15:0] = PulseDurationCounter_0_pulsecounter;
+  assign readiness[15:0] = ReadinessSearch_0_regout;
   assign regen_0_1 = enablechannels[7:0];
   assign regin_0_1 = inputs[15:0];
-  assign regout_1[15:0] = ReadinessSearch_0_regout;
-  assign speedsensorout[1:0] = ChannelsSelectorAndD_0_regout;
-  assign time_zero_0[15:0] = CounterZeroPoint_ver_0_time_zero;
-  assign time_zero_1[15:0] = CounterZeroPoint_ver_1_time_zero;
+  assign speedsen[1:0] = ChannelsSelectorAndD_0_regout;
+  assign time_s1_zero[15:0] = CounterZeroPoint_ver_1_time_zero;
+  assign time_s2_zero[15:0] = CounterZeroPoint_ver_0_time_zero;
   RotationSpeedSensor_ChannelsSelectorAndD_0_0 ChannelsSelectorAndD_0
        (.clk(clk_0_1),
         .direction(ChannelsSelectorAndD_0_direction),
