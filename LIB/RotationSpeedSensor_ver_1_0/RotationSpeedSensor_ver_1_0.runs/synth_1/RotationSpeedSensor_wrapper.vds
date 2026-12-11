@@ -1,0 +1,570 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Fri Dec 11 11:01:55 2026
+# Process ID: 3384
+# Current directory: D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1
+# Command line: vivado.exe -log RotationSpeedSensor_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source RotationSpeedSensor_wrapper.tcl
+# Log file: D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/RotationSpeedSensor_wrapper.vds
+# Journal file: D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source RotationSpeedSensor_wrapper.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/GITEA/GitHub/ES/IP_cores'.
+WARNING: [IP_Flow 19-3656] If you move the project, the path for repository 'd:/GITEA/GitHub/ES/IP_cores' may become invalid. A better location for the repository would be in a path adjacent to the project. (Current project location is 'd:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1'.)
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2019.1/data/ip'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.cache/ip 
+Command: synth_design -top RotationSpeedSensor_wrapper -part xc7z020clg484-3
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg484-3
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 716 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 843.227 ; gain = 183.352
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_wrapper' [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/hdl/RotationSpeedSensor_wrapper.v:12]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor' [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/synth/RotationSpeedSensor.v:13]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_ChannelsSelectorAndD_0_0' [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_ChannelsSelectorAndD_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_ChannelsSelectorAndD_0_0' (1#1) [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_ChannelsSelectorAndD_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_CheckToAlive_ver_1_0_0_0' [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_CheckToAlive_ver_1_0_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_CheckToAlive_ver_1_0_0_0' (2#1) [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_CheckToAlive_ver_1_0_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_CounterZeroPoint_ver_0_0' [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_CounterZeroPoint_ver_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_CounterZeroPoint_ver_0_0' (3#1) [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_CounterZeroPoint_ver_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_CounterZeroPoint_ver_0_1' [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_CounterZeroPoint_ver_0_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_CounterZeroPoint_ver_0_1' (4#1) [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_CounterZeroPoint_ver_0_1_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_DifferentialPairConv_0_0' [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_DifferentialPairConv_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_DifferentialPairConv_0_0' (5#1) [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_DifferentialPairConv_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_FrequencyDivider_ver_0_0' [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_FrequencyDivider_ver_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_FrequencyDivider_ver_0_0' (6#1) [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_FrequencyDivider_ver_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_FrequencyDivider_ver_1_0' [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_FrequencyDivider_ver_1_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_FrequencyDivider_ver_1_0' (7#1) [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_FrequencyDivider_ver_1_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_FrequencyDivider_ver_1_1' [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_FrequencyDivider_ver_1_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_FrequencyDivider_ver_1_1' (8#1) [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_FrequencyDivider_ver_1_1_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_PulseDurationCounter_0_0' [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_PulseDurationCounter_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_PulseDurationCounter_0_0' (9#1) [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_PulseDurationCounter_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_PulseDurationCounter_0_1' [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_PulseDurationCounter_0_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_PulseDurationCounter_0_1' (10#1) [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_PulseDurationCounter_0_1_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_PulseDurationCounter_0_2' [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_PulseDurationCounter_0_2_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_PulseDurationCounter_0_2' (11#1) [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_PulseDurationCounter_0_2_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_PulseDurationCounter_0_3' [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_PulseDurationCounter_0_3_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_PulseDurationCounter_0_3' (12#1) [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_PulseDurationCounter_0_3_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_ReadinessSearch_0_0' [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_ReadinessSearch_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_ReadinessSearch_0_0' (13#1) [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/.Xil/Vivado-3384-STAS-W10/realtime/RotationSpeedSensor_ReadinessSearch_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_xlconcat_0_0' [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlconcat_0_0/synth/RotationSpeedSensor_xlconcat_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'xlconcat_v2_1_3_xlconcat' [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ipshared/442e/hdl/xlconcat_v2_1_vl_rfs.v:14]
+	Parameter IN0_WIDTH bound to: 1 - type: integer 
+	Parameter IN1_WIDTH bound to: 1 - type: integer 
+	Parameter IN2_WIDTH bound to: 1 - type: integer 
+	Parameter IN3_WIDTH bound to: 1 - type: integer 
+	Parameter IN4_WIDTH bound to: 1 - type: integer 
+	Parameter IN5_WIDTH bound to: 1 - type: integer 
+	Parameter IN6_WIDTH bound to: 1 - type: integer 
+	Parameter IN7_WIDTH bound to: 1 - type: integer 
+	Parameter IN8_WIDTH bound to: 1 - type: integer 
+	Parameter IN9_WIDTH bound to: 1 - type: integer 
+	Parameter IN10_WIDTH bound to: 1 - type: integer 
+	Parameter IN11_WIDTH bound to: 1 - type: integer 
+	Parameter IN12_WIDTH bound to: 1 - type: integer 
+	Parameter IN13_WIDTH bound to: 1 - type: integer 
+	Parameter IN14_WIDTH bound to: 1 - type: integer 
+	Parameter IN15_WIDTH bound to: 1 - type: integer 
+	Parameter IN16_WIDTH bound to: 1 - type: integer 
+	Parameter IN17_WIDTH bound to: 1 - type: integer 
+	Parameter IN18_WIDTH bound to: 1 - type: integer 
+	Parameter IN19_WIDTH bound to: 1 - type: integer 
+	Parameter IN20_WIDTH bound to: 1 - type: integer 
+	Parameter IN21_WIDTH bound to: 1 - type: integer 
+	Parameter IN22_WIDTH bound to: 1 - type: integer 
+	Parameter IN23_WIDTH bound to: 1 - type: integer 
+	Parameter IN24_WIDTH bound to: 1 - type: integer 
+	Parameter IN25_WIDTH bound to: 1 - type: integer 
+	Parameter IN26_WIDTH bound to: 1 - type: integer 
+	Parameter IN27_WIDTH bound to: 1 - type: integer 
+	Parameter IN28_WIDTH bound to: 1 - type: integer 
+	Parameter IN29_WIDTH bound to: 1 - type: integer 
+	Parameter IN30_WIDTH bound to: 1 - type: integer 
+	Parameter IN31_WIDTH bound to: 1 - type: integer 
+	Parameter dout_width bound to: 8 - type: integer 
+	Parameter NUM_PORTS bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'xlconcat_v2_1_3_xlconcat' (14#1) [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ipshared/442e/hdl/xlconcat_v2_1_vl_rfs.v:14]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_xlconcat_0_0' (15#1) [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlconcat_0_0/synth/RotationSpeedSensor_xlconcat_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_xlslice_0_0' [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlslice_0_0/synth/RotationSpeedSensor_xlslice_0_0.v:57]
+INFO: [Synth 8-6157] synthesizing module 'xlslice_v1_0_2_xlslice' [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ipshared/f044/hdl/xlslice_v1_0_vl_rfs.v:13]
+	Parameter DIN_WIDTH bound to: 8 - type: integer 
+	Parameter DIN_FROM bound to: 1 - type: integer 
+	Parameter DIN_TO bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'xlslice_v1_0_2_xlslice' (16#1) [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ipshared/f044/hdl/xlslice_v1_0_vl_rfs.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_xlslice_0_0' (17#1) [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlslice_0_0/synth/RotationSpeedSensor_xlslice_0_0.v:57]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_xlslice_0_1' [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlslice_0_1/synth/RotationSpeedSensor_xlslice_0_1.v:57]
+INFO: [Synth 8-6157] synthesizing module 'xlslice_v1_0_2_xlslice__parameterized0' [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ipshared/f044/hdl/xlslice_v1_0_vl_rfs.v:13]
+	Parameter DIN_WIDTH bound to: 8 - type: integer 
+	Parameter DIN_FROM bound to: 3 - type: integer 
+	Parameter DIN_TO bound to: 3 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'xlslice_v1_0_2_xlslice__parameterized0' (17#1) [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ipshared/f044/hdl/xlslice_v1_0_vl_rfs.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_xlslice_0_1' (18#1) [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlslice_0_1/synth/RotationSpeedSensor_xlslice_0_1.v:57]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_xlslice_1_1' [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlslice_1_1/synth/RotationSpeedSensor_xlslice_1_1.v:57]
+INFO: [Synth 8-6157] synthesizing module 'xlslice_v1_0_2_xlslice__parameterized1' [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ipshared/f044/hdl/xlslice_v1_0_vl_rfs.v:13]
+	Parameter DIN_WIDTH bound to: 8 - type: integer 
+	Parameter DIN_FROM bound to: 5 - type: integer 
+	Parameter DIN_TO bound to: 5 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'xlslice_v1_0_2_xlslice__parameterized1' (18#1) [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ipshared/f044/hdl/xlslice_v1_0_vl_rfs.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_xlslice_1_1' (19#1) [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlslice_1_1/synth/RotationSpeedSensor_xlslice_1_1.v:57]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_xlslice_1_0' [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlslice_1_0/synth/RotationSpeedSensor_xlslice_1_0.v:57]
+INFO: [Synth 8-6157] synthesizing module 'xlslice_v1_0_2_xlslice__parameterized2' [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ipshared/f044/hdl/xlslice_v1_0_vl_rfs.v:13]
+	Parameter DIN_WIDTH bound to: 8 - type: integer 
+	Parameter DIN_FROM bound to: 7 - type: integer 
+	Parameter DIN_TO bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'xlslice_v1_0_2_xlslice__parameterized2' (19#1) [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ipshared/f044/hdl/xlslice_v1_0_vl_rfs.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_xlslice_1_0' (20#1) [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlslice_1_0/synth/RotationSpeedSensor_xlslice_1_0.v:57]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_xlslice_1_2' [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlslice_1_2/synth/RotationSpeedSensor_xlslice_1_2.v:57]
+INFO: [Synth 8-6157] synthesizing module 'xlslice_v1_0_2_xlslice__parameterized3' [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ipshared/f044/hdl/xlslice_v1_0_vl_rfs.v:13]
+	Parameter DIN_WIDTH bound to: 2 - type: integer 
+	Parameter DIN_FROM bound to: 0 - type: integer 
+	Parameter DIN_TO bound to: 0 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'xlslice_v1_0_2_xlslice__parameterized3' (20#1) [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ipshared/f044/hdl/xlslice_v1_0_vl_rfs.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_xlslice_1_2' (21#1) [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlslice_1_2/synth/RotationSpeedSensor_xlslice_1_2.v:57]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_xlslice_4_0' [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlslice_4_0/synth/RotationSpeedSensor_xlslice_4_0.v:57]
+INFO: [Synth 8-6157] synthesizing module 'xlslice_v1_0_2_xlslice__parameterized4' [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ipshared/f044/hdl/xlslice_v1_0_vl_rfs.v:13]
+	Parameter DIN_WIDTH bound to: 2 - type: integer 
+	Parameter DIN_FROM bound to: 1 - type: integer 
+	Parameter DIN_TO bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'xlslice_v1_0_2_xlslice__parameterized4' (21#1) [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ipshared/f044/hdl/xlslice_v1_0_vl_rfs.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_xlslice_4_0' (22#1) [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlslice_4_0/synth/RotationSpeedSensor_xlslice_4_0.v:57]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_xlslice_4_1' [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlslice_4_1/synth/RotationSpeedSensor_xlslice_4_1.v:57]
+INFO: [Synth 8-6157] synthesizing module 'xlslice_v1_0_2_xlslice__parameterized5' [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ipshared/f044/hdl/xlslice_v1_0_vl_rfs.v:13]
+	Parameter DIN_WIDTH bound to: 4 - type: integer 
+	Parameter DIN_FROM bound to: 1 - type: integer 
+	Parameter DIN_TO bound to: 0 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'xlslice_v1_0_2_xlslice__parameterized5' (22#1) [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ipshared/f044/hdl/xlslice_v1_0_vl_rfs.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_xlslice_4_1' (23#1) [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlslice_4_1/synth/RotationSpeedSensor_xlslice_4_1.v:57]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_xlslice_6_0' [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlslice_6_0/synth/RotationSpeedSensor_xlslice_6_0.v:57]
+INFO: [Synth 8-6157] synthesizing module 'xlslice_v1_0_2_xlslice__parameterized6' [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ipshared/f044/hdl/xlslice_v1_0_vl_rfs.v:13]
+	Parameter DIN_WIDTH bound to: 4 - type: integer 
+	Parameter DIN_FROM bound to: 3 - type: integer 
+	Parameter DIN_TO bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'xlslice_v1_0_2_xlslice__parameterized6' (23#1) [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ipshared/f044/hdl/xlslice_v1_0_vl_rfs.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_xlslice_6_0' (24#1) [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlslice_6_0/synth/RotationSpeedSensor_xlslice_6_0.v:57]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_xlslice_7_0' [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlslice_7_0/synth/RotationSpeedSensor_xlslice_7_0.v:57]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_xlslice_7_0' (25#1) [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlslice_7_0/synth/RotationSpeedSensor_xlslice_7_0.v:57]
+INFO: [Synth 8-6157] synthesizing module 'RotationSpeedSensor_xlslice_8_0' [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlslice_8_0/synth/RotationSpeedSensor_xlslice_8_0.v:57]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_xlslice_8_0' (26#1) [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_xlslice_8_0/synth/RotationSpeedSensor_xlslice_8_0.v:57]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor' (27#1) [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/synth/RotationSpeedSensor.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'RotationSpeedSensor_wrapper' (28#1) [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/hdl/RotationSpeedSensor_wrapper.v:12]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized4 has unconnected port Din[0]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized3 has unconnected port Din[1]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized6 has unconnected port Din[1]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized6 has unconnected port Din[0]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized5 has unconnected port Din[3]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized5 has unconnected port Din[2]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized2 has unconnected port Din[6]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized2 has unconnected port Din[5]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized2 has unconnected port Din[4]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized2 has unconnected port Din[3]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized2 has unconnected port Din[2]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized2 has unconnected port Din[1]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized2 has unconnected port Din[0]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized1 has unconnected port Din[7]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized1 has unconnected port Din[6]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized1 has unconnected port Din[4]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized1 has unconnected port Din[3]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized1 has unconnected port Din[2]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized1 has unconnected port Din[1]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized1 has unconnected port Din[0]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized0 has unconnected port Din[7]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized0 has unconnected port Din[6]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized0 has unconnected port Din[5]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized0 has unconnected port Din[4]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized0 has unconnected port Din[2]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized0 has unconnected port Din[1]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice__parameterized0 has unconnected port Din[0]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice has unconnected port Din[7]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice has unconnected port Din[6]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice has unconnected port Din[5]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice has unconnected port Din[4]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice has unconnected port Din[3]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice has unconnected port Din[2]
+WARNING: [Synth 8-3331] design xlslice_v1_0_2_xlslice has unconnected port Din[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In8[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In9[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In10[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In11[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In12[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In13[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In14[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In15[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In16[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In17[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In18[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In19[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In20[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In21[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In22[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In23[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In24[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In25[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In26[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In27[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In28[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In29[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In30[0]
+WARNING: [Synth 8-3331] design xlconcat_v2_1_3_xlconcat has unconnected port In31[0]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 907.145 ; gain = 247.270
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:04 . Memory (MB): peak = 907.145 ; gain = 247.270
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:04 . Memory (MB): peak = 907.145 ; gain = 247.270
+---------------------------------------------------------------------------------
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_PulseDurationCounter_0_0/RotationSpeedSensor_PulseDurationCounter_0_0/RotationSpeedSensor_PulseDurationCounter_0_3_in_context.xdc] for cell 'RotationSpeedSensor_i/PulseDurationCounter_0'
+Finished Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_PulseDurationCounter_0_0/RotationSpeedSensor_PulseDurationCounter_0_0/RotationSpeedSensor_PulseDurationCounter_0_3_in_context.xdc] for cell 'RotationSpeedSensor_i/PulseDurationCounter_0'
+Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_PulseDurationCounter_0_1/RotationSpeedSensor_PulseDurationCounter_0_1/RotationSpeedSensor_PulseDurationCounter_0_3_in_context.xdc] for cell 'RotationSpeedSensor_i/PulseDurationCounter_1'
+Finished Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_PulseDurationCounter_0_1/RotationSpeedSensor_PulseDurationCounter_0_1/RotationSpeedSensor_PulseDurationCounter_0_3_in_context.xdc] for cell 'RotationSpeedSensor_i/PulseDurationCounter_1'
+Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_PulseDurationCounter_0_2/RotationSpeedSensor_PulseDurationCounter_0_2/RotationSpeedSensor_PulseDurationCounter_0_3_in_context.xdc] for cell 'RotationSpeedSensor_i/PulseDurationCounter_2'
+Finished Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_PulseDurationCounter_0_2/RotationSpeedSensor_PulseDurationCounter_0_2/RotationSpeedSensor_PulseDurationCounter_0_3_in_context.xdc] for cell 'RotationSpeedSensor_i/PulseDurationCounter_2'
+Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_PulseDurationCounter_0_3/RotationSpeedSensor_PulseDurationCounter_0_3/RotationSpeedSensor_PulseDurationCounter_0_3_in_context.xdc] for cell 'RotationSpeedSensor_i/PulseDurationCounter_3'
+Finished Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_PulseDurationCounter_0_3/RotationSpeedSensor_PulseDurationCounter_0_3/RotationSpeedSensor_PulseDurationCounter_0_3_in_context.xdc] for cell 'RotationSpeedSensor_i/PulseDurationCounter_3'
+Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_FrequencyDivider_ver_0_0/RotationSpeedSensor_FrequencyDivider_ver_0_0/RotationSpeedSensor_FrequencyDivider_ver_0_0_in_context.xdc] for cell 'RotationSpeedSensor_i/FrequencyDivider_ver_0'
+Finished Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_FrequencyDivider_ver_0_0/RotationSpeedSensor_FrequencyDivider_ver_0_0/RotationSpeedSensor_FrequencyDivider_ver_0_0_in_context.xdc] for cell 'RotationSpeedSensor_i/FrequencyDivider_ver_0'
+Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_FrequencyDivider_ver_1_0/RotationSpeedSensor_FrequencyDivider_ver_1_0/RotationSpeedSensor_FrequencyDivider_ver_1_1_in_context.xdc] for cell 'RotationSpeedSensor_i/FrequencyDivider_ver_1'
+Finished Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_FrequencyDivider_ver_1_0/RotationSpeedSensor_FrequencyDivider_ver_1_0/RotationSpeedSensor_FrequencyDivider_ver_1_1_in_context.xdc] for cell 'RotationSpeedSensor_i/FrequencyDivider_ver_1'
+Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_FrequencyDivider_ver_1_1/RotationSpeedSensor_FrequencyDivider_ver_1_1/RotationSpeedSensor_FrequencyDivider_ver_1_1_in_context.xdc] for cell 'RotationSpeedSensor_i/FrequencyDivider_ver_2'
+Finished Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_FrequencyDivider_ver_1_1/RotationSpeedSensor_FrequencyDivider_ver_1_1/RotationSpeedSensor_FrequencyDivider_ver_1_1_in_context.xdc] for cell 'RotationSpeedSensor_i/FrequencyDivider_ver_2'
+Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_CounterZeroPoint_ver_0_0/RotationSpeedSensor_CounterZeroPoint_ver_0_0/RotationSpeedSensor_CounterZeroPoint_ver_0_0_in_context.xdc] for cell 'RotationSpeedSensor_i/CounterZeroPoint_ver_0'
+Finished Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_CounterZeroPoint_ver_0_0/RotationSpeedSensor_CounterZeroPoint_ver_0_0/RotationSpeedSensor_CounterZeroPoint_ver_0_0_in_context.xdc] for cell 'RotationSpeedSensor_i/CounterZeroPoint_ver_0'
+Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_CounterZeroPoint_ver_0_1/RotationSpeedSensor_CounterZeroPoint_ver_0_1/RotationSpeedSensor_CounterZeroPoint_ver_0_0_in_context.xdc] for cell 'RotationSpeedSensor_i/CounterZeroPoint_ver_1'
+Finished Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_CounterZeroPoint_ver_0_1/RotationSpeedSensor_CounterZeroPoint_ver_0_1/RotationSpeedSensor_CounterZeroPoint_ver_0_0_in_context.xdc] for cell 'RotationSpeedSensor_i/CounterZeroPoint_ver_1'
+Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_CheckToAlive_ver_1_0_0_0/RotationSpeedSensor_CheckToAlive_ver_1_0_0_0/RotationSpeedSensor_CheckToAlive_ver_1_0_0_0_in_context.xdc] for cell 'RotationSpeedSensor_i/CheckToAlive_ver_1_0_0'
+Finished Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_CheckToAlive_ver_1_0_0_0/RotationSpeedSensor_CheckToAlive_ver_1_0_0_0/RotationSpeedSensor_CheckToAlive_ver_1_0_0_0_in_context.xdc] for cell 'RotationSpeedSensor_i/CheckToAlive_ver_1_0_0'
+Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_DifferentialPairConv_0_0/RotationSpeedSensor_DifferentialPairConv_0_0/RotationSpeedSensor_DifferentialPairConv_0_0_in_context.xdc] for cell 'RotationSpeedSensor_i/DifferentialPairConv_0'
+Finished Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_DifferentialPairConv_0_0/RotationSpeedSensor_DifferentialPairConv_0_0/RotationSpeedSensor_DifferentialPairConv_0_0_in_context.xdc] for cell 'RotationSpeedSensor_i/DifferentialPairConv_0'
+Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_ChannelsSelectorAndD_0_0/RotationSpeedSensor_ChannelsSelectorAndD_0_0/RotationSpeedSensor_ChannelsSelectorAndD_0_0_in_context.xdc] for cell 'RotationSpeedSensor_i/ChannelsSelectorAndD_0'
+Finished Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_ChannelsSelectorAndD_0_0/RotationSpeedSensor_ChannelsSelectorAndD_0_0/RotationSpeedSensor_ChannelsSelectorAndD_0_0_in_context.xdc] for cell 'RotationSpeedSensor_i/ChannelsSelectorAndD_0'
+Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_ReadinessSearch_0_0/RotationSpeedSensor_ReadinessSearch_0_0/RotationSpeedSensor_ReadinessSearch_0_0_in_context.xdc] for cell 'RotationSpeedSensor_i/ReadinessSearch_0'
+Finished Parsing XDC File [d:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.srcs/sources_1/bd/RotationSpeedSensor/ip/RotationSpeedSensor_ReadinessSearch_0_0/RotationSpeedSensor_ReadinessSearch_0_0/RotationSpeedSensor_ReadinessSearch_0_0_in_context.xdc] for cell 'RotationSpeedSensor_i/ReadinessSearch_0'
+Parsing XDC File [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 982.262 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 982.262 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 982.262 ; gain = 322.387
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg484-3
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 982.262 ; gain = 322.387
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/PulseDurationCounter_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/PulseDurationCounter_1. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/PulseDurationCounter_2. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/PulseDurationCounter_3. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/xlconcat_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/FrequencyDivider_ver_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/FrequencyDivider_ver_1. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/FrequencyDivider_ver_2. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/xlslice_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/xlslice_1. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/xlslice_3. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/xlslice_2. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/CounterZeroPoint_ver_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/CounterZeroPoint_ver_1. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/CheckToAlive_ver_1_0_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/DifferentialPairConv_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/ChannelsSelectorAndD_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/ReadinessSearch_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/xlslice_4. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/xlslice_5. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/xlslice_6. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/xlslice_7. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/xlslice_8. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RotationSpeedSensor_i/xlslice_9. (constraint file  auto generated constraint, line ).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 982.262 ; gain = 322.387
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 982.262 ; gain = 322.387
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_8_0 has unconnected port Din[0]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_7_0 has unconnected port Din[1]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_6_0 has unconnected port Din[1]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_6_0 has unconnected port Din[0]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_4_1 has unconnected port Din[3]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_4_1 has unconnected port Din[2]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_4_0 has unconnected port Din[0]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_1_2 has unconnected port Din[1]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_1_0 has unconnected port Din[6]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_1_0 has unconnected port Din[5]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_1_0 has unconnected port Din[4]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_1_0 has unconnected port Din[3]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_1_0 has unconnected port Din[2]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_1_0 has unconnected port Din[1]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_1_0 has unconnected port Din[0]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_1_1 has unconnected port Din[7]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_1_1 has unconnected port Din[6]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_1_1 has unconnected port Din[4]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_1_1 has unconnected port Din[3]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_1_1 has unconnected port Din[2]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_1_1 has unconnected port Din[1]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_1_1 has unconnected port Din[0]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_0_1 has unconnected port Din[7]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_0_1 has unconnected port Din[6]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_0_1 has unconnected port Din[5]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_0_1 has unconnected port Din[4]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_0_1 has unconnected port Din[2]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_0_1 has unconnected port Din[1]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_0_1 has unconnected port Din[0]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_0_0 has unconnected port Din[7]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_0_0 has unconnected port Din[6]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_0_0 has unconnected port Din[5]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_0_0 has unconnected port Din[4]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_0_0 has unconnected port Din[3]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_0_0 has unconnected port Din[2]
+WARNING: [Synth 8-3331] design RotationSpeedSensor_xlslice_0_0 has unconnected port Din[0]
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 982.262 ; gain = 322.387
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 993.180 ; gain = 333.305
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 993.180 ; gain = 333.305
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1002.895 ; gain = 343.020
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 1017.766 ; gain = 357.891
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 1017.766 ; gain = 357.891
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 1017.766 ; gain = 357.891
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 1017.766 ; gain = 357.891
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 1017.766 ; gain = 357.891
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 1017.766 ; gain = 357.891
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+---------------------------------------------+----------+
+|      |BlackBox name                                |Instances |
++------+---------------------------------------------+----------+
+|1     |RotationSpeedSensor_ChannelsSelectorAndD_0_0 |         1|
+|2     |RotationSpeedSensor_CheckToAlive_ver_1_0_0_0 |         1|
+|3     |RotationSpeedSensor_CounterZeroPoint_ver_0_0 |         1|
+|4     |RotationSpeedSensor_CounterZeroPoint_ver_0_1 |         1|
+|5     |RotationSpeedSensor_DifferentialPairConv_0_0 |         1|
+|6     |RotationSpeedSensor_FrequencyDivider_ver_0_0 |         1|
+|7     |RotationSpeedSensor_FrequencyDivider_ver_1_0 |         1|
+|8     |RotationSpeedSensor_FrequencyDivider_ver_1_1 |         1|
+|9     |RotationSpeedSensor_PulseDurationCounter_0_0 |         1|
+|10    |RotationSpeedSensor_PulseDurationCounter_0_1 |         1|
+|11    |RotationSpeedSensor_PulseDurationCounter_0_2 |         1|
+|12    |RotationSpeedSensor_PulseDurationCounter_0_3 |         1|
+|13    |RotationSpeedSensor_ReadinessSearch_0_0      |         1|
++------+---------------------------------------------+----------+
+
+Report Cell Usage: 
++------+---------------------------------------------+------+
+|      |Cell                                         |Count |
++------+---------------------------------------------+------+
+|1     |RotationSpeedSensor_ChannelsSelectorAndD_0_0 |     1|
+|2     |RotationSpeedSensor_CheckToAlive_ver_1_0_0_0 |     1|
+|3     |RotationSpeedSensor_CounterZeroPoint_ver_0_0 |     1|
+|4     |RotationSpeedSensor_CounterZeroPoint_ver_0_1 |     1|
+|5     |RotationSpeedSensor_DifferentialPairConv_0_0 |     1|
+|6     |RotationSpeedSensor_FrequencyDivider_ver_0_0 |     1|
+|7     |RotationSpeedSensor_FrequencyDivider_ver_1_0 |     1|
+|8     |RotationSpeedSensor_FrequencyDivider_ver_1_1 |     1|
+|9     |RotationSpeedSensor_PulseDurationCounter_0_0 |     1|
+|10    |RotationSpeedSensor_PulseDurationCounter_0_1 |     1|
+|11    |RotationSpeedSensor_PulseDurationCounter_0_2 |     1|
+|12    |RotationSpeedSensor_PulseDurationCounter_0_3 |     1|
+|13    |RotationSpeedSensor_ReadinessSearch_0_0      |     1|
+|14    |IBUF                                         |    36|
+|15    |OBUF                                         |   198|
++------+---------------------------------------------+------+
+
+Report Instance Areas: 
++------+------------------------+---------------------------------+------+
+|      |Instance                |Module                           |Cells |
++------+------------------------+---------------------------------+------+
+|1     |top                     |                                 |   439|
+|2     |  RotationSpeedSensor_i |RotationSpeedSensor              |   205|
+|3     |    xlconcat_0          |RotationSpeedSensor_xlconcat_0_0 |     0|
+|4     |    xlslice_0           |RotationSpeedSensor_xlslice_0_0  |     0|
+|5     |    xlslice_1           |RotationSpeedSensor_xlslice_0_1  |     0|
+|6     |    xlslice_2           |RotationSpeedSensor_xlslice_1_1  |     0|
+|7     |    xlslice_3           |RotationSpeedSensor_xlslice_1_0  |     0|
+|8     |    xlslice_4           |RotationSpeedSensor_xlslice_1_2  |     0|
+|9     |    xlslice_5           |RotationSpeedSensor_xlslice_4_0  |     0|
+|10    |    xlslice_6           |RotationSpeedSensor_xlslice_4_1  |     0|
+|11    |    xlslice_7           |RotationSpeedSensor_xlslice_6_0  |     0|
+|12    |    xlslice_8           |RotationSpeedSensor_xlslice_7_0  |     0|
+|13    |    xlslice_9           |RotationSpeedSensor_xlslice_8_0  |     0|
++------+------------------------+---------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 1017.766 ; gain = 357.891
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 36 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:14 ; elapsed = 00:00:18 . Memory (MB): peak = 1017.766 ; gain = 282.773
+Synthesis Optimization Complete : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 1017.766 ; gain = 357.891
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1037.570 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+82 Infos, 96 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1037.570 ; gain = 648.176
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1037.570 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'D:/GITEA/GitHub/ES/IP_cores/LIB/RotationSpeedSensor_ver_1_0/RotationSpeedSensor_ver_1_0.runs/synth_1/RotationSpeedSensor_wrapper.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file RotationSpeedSensor_wrapper_utilization_synth.rpt -pb RotationSpeedSensor_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Dec 11 11:02:30 2026...

@@ -1,11 +1,12 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0x0",
+      "boundary_crc": "0x1F4C98A1333F4CF2",
       "device": "xc7z020clg484-3",
       "name": "RotationSpeedSensor",
       "synth_flow_mode": "Hierarchical",
-      "tool_version": "2019.1"
+      "tool_version": "2019.1",
+      "validated": "true"
     },
     "design_tree": {
       "PulseDurationCounter_0": "",
@@ -19,7 +20,19 @@
       "xlslice_0": "",
       "xlslice_1": "",
       "xlslice_3": "",
-      "xlslice_2": ""
+      "xlslice_2": "",
+      "CounterZeroPoint_ver_0": "",
+      "CounterZeroPoint_ver_1": "",
+      "CheckToAlive_ver_1_0_0": "",
+      "DifferentialPairConv_0": "",
+      "ChannelsSelectorAndD_0": "",
+      "ReadinessSearch_0": "",
+      "xlslice_4": "",
+      "xlslice_5": "",
+      "xlslice_6": "",
+      "xlslice_7": "",
+      "xlslice_8": "",
+      "xlslice_9": ""
     },
     "ports": {
       "pulsecounter_0": {
@@ -42,21 +55,110 @@
         "left": "15",
         "right": "0"
       },
-      "clk_0": {
+      "clk": {
         "type": "clk",
-        "direction": "I"
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "RotationSpeedSensor_clk_0",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.000",
+            "value_src": "default"
+          }
+        }
       },
       "isValid": {
         "direction": "O",
         "left": "7",
+        "right": "0",
+        "parameters": {
+          "PortWidth": {
+            "value": "8",
+            "value_src": "ip_prop"
+          }
+        }
+      },
+      "freqrateselectorin": {
+        "direction": "I"
+      },
+      "time_zero_0": {
+        "direction": "O",
+        "left": "15",
         "right": "0"
       },
-      "freqrateselectorin_0": {
-        "direction": "I"
+      "pulsecounter_rising_zero_0": {
+        "direction": "O",
+        "left": "15",
+        "right": "0"
+      },
+      "pulsecounter_falling_zero_0": {
+        "direction": "O",
+        "left": "15",
+        "right": "0"
+      },
+      "time_zero_1": {
+        "direction": "O",
+        "left": "15",
+        "right": "0"
+      },
+      "pulsecounter_rising_zero_1": {
+        "direction": "O",
+        "left": "15",
+        "right": "0"
+      },
+      "pulsecounter_falling_zero_1": {
+        "direction": "O",
+        "left": "15",
+        "right": "0"
+      },
+      "isAlive": {
+        "direction": "O",
+        "left": "7",
+        "right": "0"
       },
       "speedsensor": {
         "direction": "I",
+        "left": "7",
+        "right": "0"
+      },
+      "enablechannels": {
+        "direction": "I",
+        "left": "7",
+        "right": "0"
+      },
+      "inputs": {
+        "direction": "I",
+        "left": "15",
+        "right": "0"
+      },
+      "regout_1": {
+        "direction": "O",
+        "left": "15",
+        "right": "0"
+      },
+      "speedsensorout": {
+        "direction": "O",
+        "left": "1",
+        "right": "0"
+      },
+      "direction_0": {
+        "direction": "O",
         "left": "3",
+        "right": "0"
+      },
+      "zeropoints": {
+        "direction": "I",
+        "left": "1",
         "right": "0"
       }
     },
@@ -103,13 +205,16 @@
         "xci_name": "RotationSpeedSensor_xlslice_0_0",
         "parameters": {
           "DIN_FROM": {
-            "value": "0"
+            "value": "1"
           },
           "DIN_TO": {
-            "value": "0"
+            "value": "1"
           },
           "DIN_WIDTH": {
-            "value": "4"
+            "value": "8"
+          },
+          "DOUT_WIDTH": {
+            "value": "1"
           }
         }
       },
@@ -118,13 +223,13 @@
         "xci_name": "RotationSpeedSensor_xlslice_0_1",
         "parameters": {
           "DIN_FROM": {
-            "value": "1"
+            "value": "3"
           },
           "DIN_TO": {
-            "value": "1"
+            "value": "3"
           },
           "DIN_WIDTH": {
-            "value": "4"
+            "value": "8"
           },
           "DOUT_WIDTH": {
             "value": "1"
@@ -136,13 +241,13 @@
         "xci_name": "RotationSpeedSensor_xlslice_1_0",
         "parameters": {
           "DIN_FROM": {
-            "value": "3"
+            "value": "7"
           },
           "DIN_TO": {
-            "value": "3"
+            "value": "7"
           },
           "DIN_WIDTH": {
-            "value": "4"
+            "value": "8"
           },
           "DOUT_WIDTH": {
             "value": "1"
@@ -154,13 +259,145 @@
         "xci_name": "RotationSpeedSensor_xlslice_1_1",
         "parameters": {
           "DIN_FROM": {
+            "value": "5"
+          },
+          "DIN_TO": {
+            "value": "5"
+          },
+          "DIN_WIDTH": {
+            "value": "8"
+          },
+          "DOUT_WIDTH": {
+            "value": "1"
+          }
+        }
+      },
+      "CounterZeroPoint_ver_0": {
+        "vlnv": "setcorp:user:CounterZeroPoint_ver_1_0:1.0",
+        "xci_name": "RotationSpeedSensor_CounterZeroPoint_ver_0_0"
+      },
+      "CounterZeroPoint_ver_1": {
+        "vlnv": "setcorp:user:CounterZeroPoint_ver_1_0:1.0",
+        "xci_name": "RotationSpeedSensor_CounterZeroPoint_ver_0_1"
+      },
+      "CheckToAlive_ver_1_0_0": {
+        "vlnv": "setcorp:user:CheckToAlive_ver_1_0:1.0",
+        "xci_name": "RotationSpeedSensor_CheckToAlive_ver_1_0_0_0"
+      },
+      "DifferentialPairConv_0": {
+        "vlnv": "setcorp:user:DifferentialPairConverterToLogic_ver_2_0:1.0",
+        "xci_name": "RotationSpeedSensor_DifferentialPairConv_0_0"
+      },
+      "ChannelsSelectorAndD_0": {
+        "vlnv": "setcorp:user:ChannelsSelectorAndDirectionSearch_ver_1_0:1.0",
+        "xci_name": "RotationSpeedSensor_ChannelsSelectorAndD_0_0"
+      },
+      "ReadinessSearch_0": {
+        "vlnv": "setcorp:user:ReadinessSearch:1.0",
+        "xci_name": "RotationSpeedSensor_ReadinessSearch_0_0"
+      },
+      "xlslice_4": {
+        "vlnv": "xilinx.com:ip:xlslice:1.0",
+        "xci_name": "RotationSpeedSensor_xlslice_1_2",
+        "parameters": {
+          "DIN_FROM": {
+            "value": "0"
+          },
+          "DIN_TO": {
+            "value": "0"
+          },
+          "DIN_WIDTH": {
             "value": "2"
+          },
+          "DOUT_WIDTH": {
+            "value": "1"
+          }
+        }
+      },
+      "xlslice_5": {
+        "vlnv": "xilinx.com:ip:xlslice:1.0",
+        "xci_name": "RotationSpeedSensor_xlslice_4_0",
+        "parameters": {
+          "DIN_FROM": {
+            "value": "1"
+          },
+          "DIN_TO": {
+            "value": "1"
+          },
+          "DIN_WIDTH": {
+            "value": "2"
+          },
+          "DOUT_WIDTH": {
+            "value": "1"
+          }
+        }
+      },
+      "xlslice_6": {
+        "vlnv": "xilinx.com:ip:xlslice:1.0",
+        "xci_name": "RotationSpeedSensor_xlslice_4_1",
+        "parameters": {
+          "DIN_FROM": {
+            "value": "1"
+          },
+          "DIN_TO": {
+            "value": "0"
+          },
+          "DIN_WIDTH": {
+            "value": "4"
+          },
+          "DOUT_WIDTH": {
+            "value": "2"
+          }
+        }
+      },
+      "xlslice_7": {
+        "vlnv": "xilinx.com:ip:xlslice:1.0",
+        "xci_name": "RotationSpeedSensor_xlslice_6_0",
+        "parameters": {
+          "DIN_FROM": {
+            "value": "3"
           },
           "DIN_TO": {
             "value": "2"
           },
           "DIN_WIDTH": {
             "value": "4"
+          },
+          "DOUT_WIDTH": {
+            "value": "2"
+          }
+        }
+      },
+      "xlslice_8": {
+        "vlnv": "xilinx.com:ip:xlslice:1.0",
+        "xci_name": "RotationSpeedSensor_xlslice_7_0",
+        "parameters": {
+          "DIN_FROM": {
+            "value": "0"
+          },
+          "DIN_TO": {
+            "value": "0"
+          },
+          "DIN_WIDTH": {
+            "value": "2"
+          },
+          "DOUT_WIDTH": {
+            "value": "1"
+          }
+        }
+      },
+      "xlslice_9": {
+        "vlnv": "xilinx.com:ip:xlslice:1.0",
+        "xci_name": "RotationSpeedSensor_xlslice_8_0",
+        "parameters": {
+          "DIN_FROM": {
+            "value": "1"
+          },
+          "DIN_TO": {
+            "value": "1"
+          },
+          "DIN_WIDTH": {
+            "value": "2"
           },
           "DOUT_WIDTH": {
             "value": "1"
@@ -195,14 +432,20 @@
       },
       "clk_0_1": {
         "ports": [
-          "clk_0",
+          "clk",
           "PulseDurationCounter_0/clk",
           "PulseDurationCounter_1/clk",
           "PulseDurationCounter_2/clk",
           "PulseDurationCounter_3/clk",
           "FrequencyDivider_ver_0/clk",
           "FrequencyDivider_ver_1/clk",
-          "FrequencyDivider_ver_2/clk"
+          "FrequencyDivider_ver_2/clk",
+          "CounterZeroPoint_ver_0/clk",
+          "CounterZeroPoint_ver_1/clk",
+          "CheckToAlive_ver_1_0_0/clk",
+          "DifferentialPairConv_0/clk",
+          "ChannelsSelectorAndD_0/clk",
+          "ReadinessSearch_0/clk"
         ]
       },
       "PulseDurationCounter_0_freqrateselectorout": {
@@ -262,40 +505,28 @@
       "FrequencyDivider_ver_0_clkdiv": {
         "ports": [
           "FrequencyDivider_ver_0/clkdiv",
-          "FrequencyDivider_ver_1/ce"
+          "FrequencyDivider_ver_1/ce",
+          "PulseDurationCounter_0/ce",
+          "PulseDurationCounter_3/ce",
+          "PulseDurationCounter_1/ce",
+          "PulseDurationCounter_2/ce"
         ]
       },
       "FrequencyDivider_ver_1_clkdiv": {
         "ports": [
           "FrequencyDivider_ver_1/clkdiv",
-          "FrequencyDivider_ver_2/ce"
-        ]
-      },
-      "FrequencyDivider_ver_2_clkdiv": {
-        "ports": [
-          "FrequencyDivider_ver_2/clkdiv",
-          "PulseDurationCounter_2/ce",
-          "PulseDurationCounter_3/ce",
-          "PulseDurationCounter_1/ce",
-          "PulseDurationCounter_0/ce"
+          "FrequencyDivider_ver_2/ce",
+          "CounterZeroPoint_ver_1/ce",
+          "CounterZeroPoint_ver_0/ce"
         ]
       },
       "freqrateselectorin_0_1": {
         "ports": [
-          "freqrateselectorin_0",
+          "freqrateselectorin",
           "PulseDurationCounter_0/freqrateselectorin",
           "PulseDurationCounter_1/freqrateselectorin",
           "PulseDurationCounter_3/freqrateselectorin",
           "PulseDurationCounter_2/freqrateselectorin"
-        ]
-      },
-      "Din_0_1": {
-        "ports": [
-          "speedsensor",
-          "xlslice_0/Din",
-          "xlslice_1/Din",
-          "xlslice_3/Din",
-          "xlslice_2/Din"
         ]
       },
       "xlslice_0_Dout": {
@@ -320,6 +551,150 @@
         "ports": [
           "xlslice_3/Dout",
           "PulseDurationCounter_3/speedsensor"
+        ]
+      },
+      "CounterZeroPoint_ver_0_time_zero": {
+        "ports": [
+          "CounterZeroPoint_ver_0/time_zero",
+          "time_zero_0"
+        ]
+      },
+      "CounterZeroPoint_ver_0_pulsecounter_rising_zero": {
+        "ports": [
+          "CounterZeroPoint_ver_0/pulsecounter_rising_zero",
+          "pulsecounter_rising_zero_0"
+        ]
+      },
+      "CounterZeroPoint_ver_0_pulsecounter_falling_zero": {
+        "ports": [
+          "CounterZeroPoint_ver_0/pulsecounter_falling_zero",
+          "pulsecounter_falling_zero_0"
+        ]
+      },
+      "CounterZeroPoint_ver_1_time_zero": {
+        "ports": [
+          "CounterZeroPoint_ver_1/time_zero",
+          "time_zero_1"
+        ]
+      },
+      "CounterZeroPoint_ver_1_pulsecounter_rising_zero": {
+        "ports": [
+          "CounterZeroPoint_ver_1/pulsecounter_rising_zero",
+          "pulsecounter_rising_zero_1"
+        ]
+      },
+      "CounterZeroPoint_ver_1_pulsecounter_falling_zero": {
+        "ports": [
+          "CounterZeroPoint_ver_1/pulsecounter_falling_zero",
+          "pulsecounter_falling_zero_1"
+        ]
+      },
+      "CheckToAlive_ver_1_0_0_regout": {
+        "ports": [
+          "CheckToAlive_ver_1_0_0/regout",
+          "isAlive",
+          "ChannelsSelectorAndD_0/regalive"
+        ]
+      },
+      "Din_0_1": {
+        "ports": [
+          "speedsensor",
+          "xlslice_2/Din",
+          "xlslice_0/Din",
+          "xlslice_3/Din",
+          "xlslice_1/Din",
+          "CheckToAlive_ver_1_0_0/regin",
+          "DifferentialPairConv_0/regin",
+          "ChannelsSelectorAndD_0/regreal"
+        ]
+      },
+      "FrequencyDivider_ver_2_clkdiv": {
+        "ports": [
+          "FrequencyDivider_ver_2/clkdiv",
+          "CheckToAlive_ver_1_0_0/ce"
+        ]
+      },
+      "regen_0_1": {
+        "ports": [
+          "enablechannels",
+          "ChannelsSelectorAndD_0/regen"
+        ]
+      },
+      "DifferentialPairConv_0_regout": {
+        "ports": [
+          "DifferentialPairConv_0/regout",
+          "ChannelsSelectorAndD_0/regfiltred"
+        ]
+      },
+      "regin_0_1": {
+        "ports": [
+          "inputs",
+          "ReadinessSearch_0/regin"
+        ]
+      },
+      "ReadinessSearch_0_regout": {
+        "ports": [
+          "ReadinessSearch_0/regout",
+          "regout_1"
+        ]
+      },
+      "ChannelsSelectorAndD_0_regout": {
+        "ports": [
+          "ChannelsSelectorAndD_0/regout",
+          "speedsensorout",
+          "xlslice_4/Din",
+          "xlslice_5/Din"
+        ]
+      },
+      "xlslice_4_Dout": {
+        "ports": [
+          "xlslice_4/Dout",
+          "CounterZeroPoint_ver_0/speedsensor"
+        ]
+      },
+      "xlslice_5_Dout": {
+        "ports": [
+          "xlslice_5/Dout",
+          "CounterZeroPoint_ver_1/speedsensor"
+        ]
+      },
+      "ChannelsSelectorAndD_0_direction": {
+        "ports": [
+          "ChannelsSelectorAndD_0/direction",
+          "direction_0",
+          "xlslice_6/Din",
+          "xlslice_7/Din"
+        ]
+      },
+      "xlslice_6_Dout": {
+        "ports": [
+          "xlslice_6/Dout",
+          "CounterZeroPoint_ver_0/direction"
+        ]
+      },
+      "xlslice_7_Dout": {
+        "ports": [
+          "xlslice_7/Dout",
+          "CounterZeroPoint_ver_1/direction"
+        ]
+      },
+      "Din_0_2": {
+        "ports": [
+          "zeropoints",
+          "xlslice_8/Din",
+          "xlslice_9/Din"
+        ]
+      },
+      "xlslice_8_Dout": {
+        "ports": [
+          "xlslice_8/Dout",
+          "CounterZeroPoint_ver_0/zeropoint"
+        ]
+      },
+      "xlslice_9_Dout": {
+        "ports": [
+          "xlslice_9/Dout",
+          "CounterZeroPoint_ver_1/zeropoint"
         ]
       }
     }

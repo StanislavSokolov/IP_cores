@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchPart="xc7z020clg484-3" LaunchTime="1796976007">
+  <File Type="PA-TCL" Name="RotationSpeedSensor_wrapper.tcl"/>
+  <File Type="RDS-PROPCONSTRS" Name="RotationSpeedSensor_wrapper_drc_synth.rpt"/>
+  <File Type="REPORTS-TCL" Name="RotationSpeedSensor_wrapper_reports.tcl"/>
+  <File Type="RDS-RDS" Name="RotationSpeedSensor_wrapper.vds"/>
+  <File Type="RDS-UTIL" Name="RotationSpeedSensor_wrapper_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="RotationSpeedSensor_wrapper_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="RotationSpeedSensor_wrapper.dcp"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="RotationSpeedSensor_wrapper_timing_summary_synth.rpt"/>
+  <File Type="VDS-TIMING-PB" Name="RotationSpeedSensor_wrapper_timing_summary_synth.pb"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/bd/RotationSpeedSensor/RotationSpeedSensor.bd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/bd/RotationSpeedSensor/hdl/RotationSpeedSensor_wrapper.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="RotationSpeedSensor_wrapper"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2019"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="RotationSpeedSensor_ReadinessSearch_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="RotationSpeedSensor_FrequencyDivider_ver_1_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="RotationSpeedSensor_PulseDurationCounter_0_3"/>
+  <BlockFileSet Type="BlockSrcs" Name="RotationSpeedSensor_CounterZeroPoint_ver_0_1"/>
+  <BlockFileSet Type="BlockSrcs" Name="RotationSpeedSensor_PulseDurationCounter_0_2"/>
+  <BlockFileSet Type="BlockSrcs" Name="RotationSpeedSensor_CheckToAlive_ver_1_0_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="RotationSpeedSensor_FrequencyDivider_ver_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="RotationSpeedSensor_FrequencyDivider_ver_1_1"/>
+  <BlockFileSet Type="BlockSrcs" Name="RotationSpeedSensor_PulseDurationCounter_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="RotationSpeedSensor_CounterZeroPoint_ver_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="RotationSpeedSensor_PulseDurationCounter_0_1"/>
+  <BlockFileSet Type="BlockSrcs" Name="RotationSpeedSensor_ChannelsSelectorAndD_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="RotationSpeedSensor_DifferentialPairConv_0_0"/>
+</GenRun>
